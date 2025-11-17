@@ -1,0 +1,19 @@
+{
+  "name": "backend-dev-portfolio",
+  "version": "1.0.0",
+  "description": "Professional portfolio website for backend developers",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  },
+  "keywords": [
+    "portfolio",
+    "backend",
+    "developer",
+    "website"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+
